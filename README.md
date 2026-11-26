@@ -12,7 +12,7 @@ One explanation of the glass in five seconds: the glass is half full to an optim
 node main.ts
 ```
 
-Writes the line to `/output/entry.txt` (165 characters, one line, deterministic).
+Writes the line to `/output/entry.txt` (157 characters, one line, deterministic).
 
 ---
 
